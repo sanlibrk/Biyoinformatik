@@ -26,6 +26,14 @@ Eşleşmeyi modele eklemek keşif listesini değiştirdi. Daha uzun liste, yönt
 
 ![PCA: kontrol ve Dex örnekleri, hücre hatlarına göre birleştirilmiş](outputs/01_pca.png)
 
+## Aşama 2 · Tek bir hücre hattı sonucu taşıyor mu?
+
+Her seferinde bir hattın **hem Dex hem kontrol** örneğini çıkardık ve eşleşmeli modeli kalan üç çiftle yeniden kurduk. Birinci aşamadaki ana sonuçları değiştirmeden, etki yönlerinin ve istatistiksel keşif listesinin bu değişikliğe ne kadar duyarlı olduğunu ölçtük.
+
+[Sağlamlık raporu ve sunum eki](docs/hat-duyarlilik-analizi.md) · [Dört tekrarın özeti](outputs/sensitivity/folds.csv) · [Gen bazında tam sonuç](outputs/sensitivity/gene_stability.csv.gz)
+
+![Dört tekrar boyunca keşif listesinin ve örnek genlerin davranışı](outputs/sensitivity/donor_sensitivity.png)
+
 ## Yeniden çalıştır
 
 Python 3.12 ve internet erişimi gerekir. Girdi ilk çalıştırmada NCBI’den alınır ve SHA-256 doğrulanır. Windows’ta ikinci satırdan itibaren Python komutları için sanal ortamın .venv/Scripts/python.exe yolunu kullan.
@@ -34,6 +42,8 @@ Python 3.12 ve internet erişimi gerekir. Girdi ilk çalıştırmada NCBI’den 
     .venv/bin/python -m pip install -r requirements.txt
     .venv/bin/python src/analyze.py
     .venv/bin/python src/check.py
+    .venv/bin/python src/sensitivity.py
+    .venv/bin/python src/check_sensitivity.py
 
 PDF’leri üretmek için aynı ortamda requirements-docs.txt paketlerini kur ve python src/render.py çalıştır. DejaVu Sans yazı tipleri farklı bir konumdaysa BIO_FONT_DIR değişkenini ayarla. Belgeler, analizde üretilen özet ve grafikleri kullanır.
 
