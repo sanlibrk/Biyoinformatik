@@ -1,0 +1,79 @@
+{
+  "dataset": "GSE52778",
+  "sha256": "8f5d0adafcb5d943338e196b99aa87dd8ca2515927450627b7443328a3956603",
+  "n_geo_samples": 16,
+  "n_samples": 8,
+  "n_donors": 4,
+  "genes_input": 39376,
+  "genes_filtered": 16802,
+  "alpha": 0.05,
+  "pc_percent": [
+    33.07951381525046,
+    30.94922510573941
+  ],
+  "min_reads": 19198197,
+  "max_reads": 39063139,
+  "models": {
+    "paired": {
+      "rank": 5,
+      "residual_df": 3,
+      "q_available": 16802,
+      "fdr": 4454,
+      "up": 2413,
+      "down": 2041,
+      "fdr_and_abs_lfc_ge_1": 1065
+    },
+    "unpaired": {
+      "rank": 2,
+      "residual_df": 6,
+      "q_available": 16771,
+      "fdr": 3202,
+      "up": 1808,
+      "down": 1394,
+      "fdr_and_abs_lfc_ge_1": 883
+    }
+  },
+  "overlap": 2973,
+  "paired_only": 1481,
+  "unpaired_only": 229,
+  "jaccard": 0.6348494554772581,
+  "lfc_spearman": 0.9955332590070278,
+  "n_common_q": 16771,
+  "reference_genes": {
+    "CRISPLD2": {
+      "gene_id": "83716",
+      "lfc_a": 2.6276120093736894,
+      "q_a": 2.0267199902415237e-61,
+      "lfc_b": 2.6964058355530396,
+      "q_b": 3.8765789294649183e-22,
+      "positive_pairs": 4
+    },
+    "FKBP5": {
+      "gene_id": "2289",
+      "lfc_a": 4.03039415963724,
+      "q_a": 2.1084864902286306e-26,
+      "lfc_b": 3.9315246476440504,
+      "q_b": 8.80536138163988e-37,
+      "positive_pairs": 4
+    },
+    "TSC22D3": {
+      "gene_id": "1831",
+      "lfc_a": 3.206177443594362,
+      "q_a": 2.0749547110899007e-19,
+      "lfc_b": 3.3576813357701805,
+      "q_b": 4.971330664225904e-18,
+      "positive_pairs": 4
+    }
+  },
+  "versions": {
+    "pydeseq2": "0.5.2",
+    "pandas": "2.3.3",
+    "numpy": "2.3.5",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.8.0",
+    "matplotlib": "3.10.8",
+    "formulaic": "1.2.2",
+    "anndata": "0.13.5"
+  },
+  "python": "3.12.16"
+}
