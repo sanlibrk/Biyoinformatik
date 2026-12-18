@@ -1,0 +1,8 @@
+name: biyoinformatik-r
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - r-base=4.5.3
+  - bioconductor-edger=4.10.7
+  - bioconductor-limma=3.68.5

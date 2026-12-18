@@ -1,0 +1,96 @@
+{
+  "dataset": "GSE52778",
+  "sha256": "8f5d0adafcb5d943338e196b99aa87dd8ca2515927450627b7443328a3956603",
+  "genes": 16802,
+  "alpha": 0.05,
+  "method_stats": {
+    "python": {
+      "tested": 16802,
+      "hits": 4454,
+      "up": 2413,
+      "down": 2041
+    },
+    "edger": {
+      "tested": 16802,
+      "hits": 5559,
+      "up": 2853,
+      "down": 2706
+    },
+    "voom": {
+      "tested": 16802,
+      "hits": 5602,
+      "up": 2877,
+      "down": 2725
+    }
+  },
+  "comparisons": [
+    {
+      "left": "python",
+      "right": "edger",
+      "jointly_tested": 16802,
+      "shared": 4334,
+      "union": 5679,
+      "shared_same_direction": 4334,
+      "jaccard": 0.7631625286141926,
+      "spearman": 0.9984976134771822
+    },
+    {
+      "left": "python",
+      "right": "voom",
+      "jointly_tested": 16802,
+      "shared": 4341,
+      "union": 5715,
+      "shared_same_direction": 4341,
+      "jaccard": 0.7595800524934383,
+      "spearman": 0.9979838689045408
+    },
+    {
+      "left": "edger",
+      "right": "voom",
+      "jointly_tested": 16802,
+      "shared": 5504,
+      "union": 5657,
+      "shared_same_direction": 5504,
+      "jaccard": 0.9729538624712746,
+      "spearman": 0.9993027135512847
+    }
+  ],
+  "three_significant": 4323,
+  "three_same_direction": 4323,
+  "stable_phase2": 2417,
+  "agreement_and_robustness": 2417,
+  "reference_genes": {
+    "CRISPLD2": {
+      "python_lfc": 2.62761200937,
+      "edger_lfc": 2.62482596061749,
+      "voom_lfc": 2.62380183358469,
+      "python_q": 2.0267199902400003e-61,
+      "edger_q": 8.13934276853726e-05,
+      "voom_q": 5.64560791558995e-05,
+      "core": true
+    },
+    "FKBP5": {
+      "python_lfc": 4.03039415964,
+      "edger_lfc": 4.00455850793402,
+      "voom_lfc": 3.99422253157129,
+      "python_q": 2.10848649023e-26,
+      "edger_q": 5.38528529045899e-05,
+      "voom_q": 3.68775464664138e-05,
+      "core": true
+    },
+    "TSC22D3": {
+      "python_lfc": 3.20617744359,
+      "edger_lfc": 3.20981847094681,
+      "voom_lfc": 3.2384850710822,
+      "python_q": 2.07495471109e-19,
+      "edger_q": 8.86586627767421e-05,
+      "voom_q": 4.88912686185125e-05,
+      "core": true
+    }
+  },
+  "r_versions": [
+    "R version 4.5.3 (2026-03-11)",
+    "edgeR 4.10.7",
+    "limma 3.68.5"
+  ]
+}

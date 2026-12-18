@@ -1,0 +1,9 @@
+"metric","value"
+"genes",16802
+"paired_edger",5559
+"unpaired_edger",2292
+"shared_paired_unpaired",2292
+"stable_edger_all_four",2964
+"paired_voom",5602
+"r_methods_same_direction",5504
+"r_methods_plus_r_stability",2964

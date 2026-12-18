@@ -13,6 +13,17 @@ Dört insan hava yolu düz kas hücre hattında, deksametazon yanıtı için **a
 | [Görselli öğrenme rehberi (PDF)](docs/ogrenme-rehberi.pdf) | Biyolojik mantık, kod, mini alıştırmalar ve savunma soruları |
 | [Analiz tasarımı](docs/analiz-tasarimi.md) · [Kaynaklar](docs/kaynaklar.md) | Kararların gerekçesi ve veri kökeni |
 
+## R ile baştan sona çalıştır
+
+[Açıklamalı R atölyesi](docs/r-atolyesi.md) · [Yalnız R sonuç özeti](outputs/methods/r_summary.csv) · [Dört tekrarın R özeti](outputs/methods/r_fold_summary.csv)
+
+[Aşama 1](docs/analiz-tasarimi.md): eşleşmeli/eşleşmesiz edgeR. [Aşama 2](docs/hat-duyarlilik-analizi.md): dört hat-çıkarma tekrarı edgeR ile. [Aşama 3](docs/yontem-karsilastirmasi.md): eşleşmeli edgeR ve limma-voom karşılaştırması. **Python gerekmez.** Doğrulanan R paket sürümleri [ortam tanımında](environment-r.yml); Windows’ta R ve BiocManager ile edgeR ve limma kurulabilir (aynı sürümler doğrulanmadı).
+
+    Rscript src/compare_r.R
+    Rscript src/check_r.R
+
+İlk çalıştırmada R, NCBI sayımlarını indirir ve SHA-256 ile doğrular. Python akışı aşağıda, önceki sonuçları ve üç yöntemli karşılaştırmayı yeniden üretmek isteyenler için korunur.
+
 ## Deney ve sonuç
 
 [NCBI GEO GSE52778](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE52778) serisinden sekiz RNA-seq kütüphanesi seçildi: dört hattın her birinde bir Dex, bir kontrol. NCBI’nin GRCh38.p13 gen sayımları kullanıldı. 16.802 gen ortak düşük sayım ön filtresini geçti.
@@ -34,6 +45,14 @@ Her seferinde bir hattın **hem Dex hem kontrol** örneğini çıkardık ve eşl
 
 ![Dört tekrar boyunca keşif listesinin ve örnek genlerin davranışı](outputs/sensitivity/donor_sensitivity.png)
 
+## Aşama 3 · Aynı sonuçlar farklı yazılımla da çıkıyor mu?
+
+PyDESeq2, edgeR QL ve limma-voom aynı sekiz örnekte ve aynı eşleşmeli tasarımda karşılaştırıldı. Hem üç yöntemin ortak bulgularını hem de bunlardan dört hat-çıkarma tekrarına dayananları ayrı raporladık. Bu karşılaştırma bağımsız biyolojik doğrulama değildir.
+
+[Yöntem karşılaştırması ve alıştırmalar](docs/yontem-karsilastirmasi.md) · [Tam R sonuçları](outputs/methods/r_gene_results.csv.gz) · [Ortak ve kararlı genler](outputs/methods/robust_gene_set.csv)
+
+![Üç yöntemin bulguları ve aynı yönde desteklenen genler](outputs/methods/method_agreement.png)
+
 ## Yeniden çalıştır
 
 Python 3.12 ve internet erişimi gerekir. Girdi ilk çalıştırmada NCBI’den alınır ve SHA-256 doğrulanır. Windows’ta ikinci satırdan itibaren Python komutları için sanal ortamın .venv/Scripts/python.exe yolunu kullan.
@@ -44,6 +63,8 @@ Python 3.12 ve internet erişimi gerekir. Girdi ilk çalıştırmada NCBI’den 
     .venv/bin/python src/check.py
     .venv/bin/python src/sensitivity.py
     .venv/bin/python src/check_sensitivity.py
+
+R ve Python yöntemlerini aynı tabloda karşılaştırmak için önce yukarıdaki R komutlarını, ardından aynı Python ortamında `python src/compare_methods.py` çalıştır.
 
 PDF’leri üretmek için aynı ortamda requirements-docs.txt paketlerini kur ve python src/render.py çalıştır. DejaVu Sans yazı tipleri farklı bir konumdaysa BIO_FONT_DIR değişkenini ayarla. Belgeler, analizde üretilen özet ve grafikleri kullanır.
 
