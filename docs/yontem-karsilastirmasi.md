@@ -1,6 +1,6 @@
-# Aşama 3 | Aynı RNA-seq deneyi, üç analiz yöntemi
+# Aşama 3 · Aynı RNA-seq deneyi, üç analiz yöntemi
 
-**Öznur Hoca · Biyoinformatik dersi · Burak Şanlı**
+[Çalışmanın ana sayfası](../README.md) · [← Aşama 2](hat-duyarlilik-analizi.md) · [Aşama 4 →](dis-veri-karsilastirmasi.md)
 
 ## Soru
 
