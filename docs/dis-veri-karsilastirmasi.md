@@ -1,4 +1,6 @@
-# Aşama 4: Deksametazon yanıtı budesonid verisine taşınıyor mu?
+# Aşama 4 · Deksametazon yanıtı budesonid verisine taşınıyor mu?
+
+[Çalışmanın ana sayfası](../README.md) · [← Aşama 3](yontem-karsilastirmasi.md)
 
 ## Biyolojik soru
 
