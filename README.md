@@ -24,6 +24,12 @@ Dört insan hava yolu düz kas hücre hattında, deksametazon yanıtı için **a
 
 İlk çalıştırmada R, NCBI sayımlarını indirir ve SHA-256 ile doğrular. Python akışı aşağıda, önceki sonuçları ve üç yöntemli karşılaştırmayı yeniden üretmek isteyenler için korunur.
 
+## Aşama 4: Başka bir steroide genelleniyor mu?
+
+[Açıklamalı dış veri karşılaştırması](docs/dis-veri-karsilastirmasi.md) · [Sonuç özeti](outputs/external/summary.csv) · [CRISPLD2, FKBP5, TSC22D3](outputs/external/reference_genes.csv)
+
+GSE94335 ile R’de değişim yönünü karşılaştırdık. Hücre tipi aynı; ilaç, doz ve süre farklı. Bu bir birebir doğrulama değil. `Rscript src/external_r.R`
+
 ## Deney ve sonuç
 
 [NCBI GEO GSE52778](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE52778) serisinden sekiz RNA-seq kütüphanesi seçildi: dört hattın her birinde bir Dex, bir kontrol. NCBI’nin GRCh38.p13 gen sayımları kullanıldı. 16.802 gen ortak düşük sayım ön filtresini geçti.

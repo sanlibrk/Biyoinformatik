@@ -1,0 +1,9 @@
+"metric","value"
+"panel_total",2964
+"mapped_one_to_one",2789
+"measured_all_16",2645
+"eligible_nonzero",2477
+"same_direction",2153
+"eligible_abs_ge_025",1751
+"same_direction_abs_ge_025",1662
+"spearman",0.817632447859987
