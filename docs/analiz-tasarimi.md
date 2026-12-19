@@ -1,4 +1,6 @@
-# Deney tasarımı ve kararlar
+# Aşama 1 · Deney tasarımı ve kararlar
+
+[Çalışmanın ana sayfası](../README.md) · [Aşama 2 →](hat-duyarlilik-analizi.md)
 
 **Soru:** Dört insan hava yolu düz kas hücre hattında, her hattın kendi kontrolünü hesaba katmak, deksametazonla ilişkili diferansiyel ifade listesini değiştiriyor mu?
 
