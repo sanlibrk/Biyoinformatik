@@ -1,6 +1,6 @@
-# Aşama 2 | RNA-seq sonuçları tek bir hücre hattına mı bağlı?
+# Aşama 2 · RNA-seq sonuçları tek bir hücre hattına mı bağlı?
 
-**Öznur Hoca · Biyoinformatik dersi · Burak Şanlı**
+[Çalışmanın ana sayfası](../README.md) · [← Aşama 1](analiz-tasarimi.md) · [Aşama 3 →](yontem-karsilastirmasi.md)
 
 ## Araştırma sorusu
 
